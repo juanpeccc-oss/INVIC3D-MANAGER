@@ -1,4 +1,4 @@
 export const config = {
-  url: 'https://kqtgfwdbxjpxoxae fto.supabase.co'.replace(' ', ''),
+  url: 'https://kqtgfwdbxjxpxoxaefto.supabase.co',
   key: 'sb_publishable_KrwgqH1eqX4LAiWAHYpZlg_1vojxoEJ'
 };
